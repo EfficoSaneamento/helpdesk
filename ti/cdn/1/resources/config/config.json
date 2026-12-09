@@ -1,0 +1,106 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0",
+        "MEDIUM": "layout_0",
+        "SMALL": "layout_0"
+      },
+      "isDefault": true,
+      "label": "Controle de Licenças",
+      "header": false,
+      "footer": false,
+      "isVisible": true
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_licencas",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    }
+  },
+  "exbVersion": "1.21.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/master/",
+  "forBuilderAttributes": {
+    "lockLayout": false
+  },
+  "template": "blankfullscreen",
+  "widgets": {
+    "widget_licencas": {
+      "id": "widget_licencas",
+      "uri": "widgets/controle-licencas/",
+      "version": "1.0.0",
+      "label": "Controle de Licenças",
+      "config": {
+        "serviceUrl": "",
+        "metodoRateio": "uso",
+        "emailTI": "alvaro.santos@effico.com.br"
+      },
+      "useDataSources": []
+    }
+  },
+  "widgetsManifest": {
+    "widgets/controle-licencas/": {
+      "name": "controle-licencas",
+      "label": "Controle de Licenças",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Controle de licenças corporativas: licenças, usuários vinculados, centros de custo, rateio fixo e conciliação, gravados em tabelas do ArcGIS Online.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 1200,
+        "height": 760
+      }
+    }
+  },
+  "views": {},
+  "sections": {},
+  "dialogs": {},
+  "messageConfigs": {},
+  "attributes": {
+    "portalUrl": "https://efficoutilities.maps.arcgis.com"
+  },
+  "timestamp": "1796755061334",
+  "sharedThemeVariables": {
+    "header": {},
+    "body": {},
+    "button": {}
+  },
+  "mainLocale": "pt-br",
+  "dataSources": {}
+}

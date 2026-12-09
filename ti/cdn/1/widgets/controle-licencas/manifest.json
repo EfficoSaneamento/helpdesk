@@ -1,0 +1,21 @@
+{
+  "name": "controle-licencas",
+  "label": "Controle de Licenças",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Controle de licenças corporativas: licenças, usuários vinculados, centros de custo, rateio fixo e conciliação, gravados em tabelas do ArcGIS Online.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasSettingPage": false
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 1200,
+    "height": 760
+  }
+}
