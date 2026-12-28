@@ -85,7 +85,7 @@
             <option>E-mail / Microsoft 365</option>
             <option>Acessos e Senhas</option>
             <option>Configurações e Aplicativos</option>
-            <option>Rede / Internet / VPN</option>
+            <option>Rede / Internet</option>
             <option>Impressoras e Periféricos</option>
             <option>Instalação de Softwares</option>
             <option>Telefonia e Dispositivos Móveis</option>
@@ -107,26 +107,17 @@
           <label for="setor">Setor</label>
           <select id="setor" required>
             <option value="" disabled selected>Escolha…</option>
-            <option>Administrativo</option><option>Comercial</option><option>Departamento Pessoal</option><option>Diretoria</option>
-            <option>Engenharia</option><option>Financeiro</option><option>Operação / Campo</option><option>Suprimentos</option><option>TI</option><option>Outro</option>
+            <option>RH</option><option>Comercial</option><option>Departamento Pessoal</option><option>Suprimentos</option>
+            <option>Engenharia</option><option>Financeiro</option><option>FP&A</option>
           </select>
         </div>
       </div>
 
-      <div class="campo">
-        <span class="rot" id="rotPri">Prioridade</span>
-        <div class="seg" role="radiogroup" aria-labelledby="rotPri">
-          <input type="radio" name="prioridade" id="p1" value="Baixa"><label for="p1">Baixa</label>
-          <input type="radio" name="prioridade" id="p2" value="Média" checked><label for="p2">Média</label>
-          <input type="radio" name="prioridade" id="p3" value="Alta"><label for="p3">Alta</label>
-          <input type="radio" name="prioridade" id="p4" value="Urgente"><label for="p4">Urgente</label>
-        </div>
-        <div class="dica">Urgente = você está parado e não consegue trabalhar.</div>
-      </div>
 
       <div class="campo">
         <label for="descricao">Detalhes <small>(opcional)</small> <span class="cont" id="cDesc">0/2000</span></label>
-        <textarea id="descricao" maxlength="2000" placeholder="Desde quando acontece, em qual computador, qual mensagem de erro aparece…"></textarea>
+        <textarea id="descricao" maxlength="2000" placeholder="Desde quando acontece, em qual computador, qual mensagem de erro aparece, se você está parado ou se mais gente tem o mesmo problema…"></textarea>
+        <div class="dica">A TI define a prioridade automaticamente pelo que você contar aqui: diga se não consegue trabalhar ou se o setor inteiro foi afetado.</div>
       </div>
 
       <div class="dois">
@@ -194,7 +185,7 @@
 
     $('enviar').disabled = true;
     try {
-      const atributos = { resumo, descricao, nome, email: `${usuario}@${DOMINIO}`, setor: $('setor').value, categoria: $('categoria').value, prioridade: document.querySelector('input[name=prioridade]:checked').value, origem: 'pagina', segundos };
+      const atributos = { resumo, descricao, nome, email: `${usuario}@${DOMINIO}`, setor: $('setor').value, categoria: $('categoria').value, origem: 'pagina', segundos };
       const r = await fetch(`${TABELA}/addFeatures`, { method: 'POST', body: new URLSearchParams({ f: 'json', features: JSON.stringify([{ attributes: atributos }]) }) });
       const j = await r.json();
       const res = j.addResults && j.addResults[0];
